@@ -1,0 +1,12 @@
+local.properties
+.gradle/
+**/build/
+.cxx/
+.idea/
+*.apk
+*.aab
+captures/
+external/
+
+# VpnHotspotNG extras
+**/.DS_Store
